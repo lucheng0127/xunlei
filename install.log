@@ -1,0 +1,347 @@
+config file not exist, create it!
+no conf found, re-copy sample config file
+SN_CONF:
+SN_SYS:
+SN exists
+no zthunder service exists
+SN_CONF:Z0420100NSW26
+SN_SYS:
+reset SN_CONF
+no conf found, re-copy sample config file
+SN_CONF:
+SN_SYS:Z0430010ERRCT
+reset SN_CONF
+stop result: proc does not exist
+SN_CONF:Z0430010ERRCT
+SN_SYS:
+reset SN_CONF
+stop result: proc does not exist
+no conf found, re-copy sample config file
+SN_CONF:
+SN_SYS:Z0430000EUGTU
+reset SN_CONF
+stop result: proc does not exist
+SN_CONF:Z0430000EUGTU
+SN_SYS:Z0430000EXWZL
+reset SN_CONF
+stop result: proc does not exist
+SN_CONF:Z0430000EXWZL
+SN_SYS:
+reset SN_CONF
+stop result: proc does not exist
+no conf found, re-copy sample config file
+SN_CONF:
+SN_SYS:Z04A0000BLJRP
+reset SN_CONF
+stop result: proc does not exist
+SN_CONF:Z04A0000BLJRP
+SN_SYS:
+reset SN_CONF
+stop result: proc does not exist
+no conf found, re-copy sample config file
+SN_CONF:
+SN_SYS:Z04A0000BLJRP
+reset SN_CONF
+stop result: proc does not exist
+SN_CONF:Z04A0000BLJRP
+SN_SYS:
+reset SN_CONF
+stop result: proc does not exist
+no conf found, re-copy sample config file
+SN_CONF:
+SN_SYS:Z04A0000BLJRP
+reset SN_CONF
+stop result: proc does not exist
+SN_CONF:Z04A0000BLJRP
+SN_SYS:
+reset SN_CONF
+stop result: proc does not exist
+no conf found, re-copy sample config file
+SN_CONF:
+SN_SYS:Z04A0000BR9NW
+reset SN_CONF
+stop result: proc does not exist
+SN_CONF:Z04A0000BR9NW
+SN_SYS:
+reset SN_CONF
+stop result: proc does not exist
+no conf found, re-copy sample config file
+SN_CONF:
+SN_SYS:Z04A0000BR9NW
+reset SN_CONF
+stop result: proc does not exist
+SN_CONF:Z04A0000BR9NW
+SN_SYS:Z04A01012BN6I
+reset SN_CONF
+stop result: proc does not exist
+/zspace/update/unzip/Z04A_SERVICE/zspace/applications/services/xunlei
+start cp openbox config
+end cp openbox config
+start restart xinit
+end restart xinit
+
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux Z423-BN6I 5.17.13-z423-generic #43 SMP PREEMPT Wed Oct 25 14:26:37 CST 2023 x86_64
+Kernel command line: BOOT_IMAGE=/boot/vmlinuz-5.17.13-z423-generic root=UUID=78cd8bee-169e-47d0-856b-ad732d673bfe ro net.ifnames=0 biosdevname=0
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.1 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.0.log", Time: Mon Aug 26 15:13:56 2024
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+Obt-Message: Xinerama extension is not present on the server
+Openbox-Message: Unable to find a valid menu file "/var/lib/openbox/debian-menu.xml"
+/usr/bin/xrandr: cannot find preferred mode
+/bin/sh: 1: exec: /usr/lib/update-notifier/ubuntu-advantage-notification: not found
+/bin/sh: 1: exec: update-notifier: not found
+/bin/sh: 1: exec: /usr/bin/spice-vdagent: not found
+/bin/sh: 1: exec: nm-applet: not found
+/bin/sh: 1: exec: xdg-user-dirs-gtk-update: not found
+/bin/sh: 1: exec: /usr/libexec/gnome-shell-overrides-migration.sh: not found
+/bin/sh: 1: exec: system-config-printer-applet: not found
+/bin/sh: 1: exec: /usr/libexec/evolution-data-server/evolution-alarm-notify: not found
+/bin/sh: 1: exec: /usr/libexec/geoclue-2.0/demos/agent: not found
+Failed to launch bus: Failed to connect to session busFailure: Module initialization failed
+/usr/bin/xinit: connection to X server lost
+
+waiting for X server to shut down XIO:  fatal IO error 4 (Interrupted system call) on X server ":0"
+      after 853 requests (853 known processed) with 0 events remaining.
+(II) Server terminated successfully (0). Closing log file.
+
+/usr/bin/xinit: unexpected signal 15
+/zspace/update/unzip/Z04A_SERVICE/zspace/applications/services/xunlei
+start cp openbox config
+end cp openbox config
+start restart xinit
+end restart xinit
+
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux Z423-BN6I 5.17.13-z423-generic #1 SMP PREEMPT Tue Aug 20 11:49:36 CST 2024 x86_64
+Kernel command line: BOOT_IMAGE=/boot/vmlinuz-5.17.13-z423-generic root=UUID=78cd8bee-169e-47d0-856b-ad732d673bfe ro net.ifnames=0 biosdevname=0
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.1 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.0.log", Time: Sat Sep 21 20:47:53 2024
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+Obt-Message: Xinerama extension is not present on the server
+Openbox-Message: Unable to find a valid menu file "/var/lib/openbox/debian-menu.xml"
+/usr/bin/xrandr: cannot find preferred mode
+/bin/sh: 1: exec: /usr/lib/update-notifier/ubuntu-advantage-notification: not found
+/bin/sh: 1: exec: update-notifier: not found
+/bin/sh: 1: exec: /usr/bin/spice-vdagent: not found
+/bin/sh: 1: exec: nm-applet: not found
+/bin/sh: 1: exec: xdg-user-dirs-gtk-update: not found
+/bin/sh: 1: exec: /usr/libexec/gnome-shell-overrides-migration.sh: not found
+/bin/sh: 1: exec: system-config-printer-applet: not found
+/bin/sh: 1: exec: /usr/libexec/evolution-data-server/evolution-alarm-notify: not found
+/bin/sh: 1: exec: /usr/libexec/geoclue-2.0/demos/agent: not found
+Failed to launch bus: Failed to connect to session busFailure: Module initialization failed
+/usr/bin/xinit: connection to X server lost
+
+waiting for X server to shut down XIO:  fatal IO error 4 (Interrupted system call) on X server ":0"
+      after 853 requests (853 known processed) with 0 events remaining.
+(II) Server terminated successfully (0). Closing log file.
+
+/usr/bin/xinit: unexpected signal 15
+/zspace/update/unzip/Z04A_SERVICE/zspace/applications/services/xunlei
+start cp openbox config
+end cp openbox config
+start restart xinit
+end restart xinit
+
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux Z423-BN6I 5.17.13-z423-generic #1 SMP PREEMPT Tue Aug 20 11:49:36 CST 2024 x86_64
+Kernel command line: BOOT_IMAGE=/boot/vmlinuz-5.17.13-z423-generic root=UUID=78cd8bee-169e-47d0-856b-ad732d673bfe ro net.ifnames=0 biosdevname=0
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.1 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.0.log", Time: Thu Oct 24 03:22:49 2024
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+Obt-Message: Xinerama extension is not present on the server
+Openbox-Message: Unable to find a valid menu file "/var/lib/openbox/debian-menu.xml"
+/usr/bin/xrandr: cannot find preferred mode
+feh WARNING: You have no HOME, cannot read configuration
+/bin/sh: 1: exec: /usr/lib/update-notifier/ubuntu-advantage-notification: not found
+/bin/sh: 1: exec: update-notifier: not found
+/bin/sh: 1: exec: /usr/bin/spice-vdagent: not found
+/bin/sh: 1: exec: nm-applet: not found
+/bin/sh: 1: exec: xdg-user-dirs-gtk-update: not found
+/bin/sh: 1: exec: /usr/libexec/gnome-shell-overrides-migration.sh: not found
+/bin/sh: 1: exec: system-config-printer-applet: not found
+/bin/sh: 1: exec: /usr/libexec/evolution-data-server/evolution-alarm-notify: not found
+/bin/sh: 1: exec: /usr/libexec/geoclue-2.0/demos/agent: not found
+Failed to launch bus: Failed to connect to session busFailure: Module initialization failed
+/zspace/update/unzip/Z04A_SERVICE/zspace/applications/services/xunlei
+start cp openbox config
+end cp openbox config
+start restart xinit
+end restart xinit
+
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux Z423-BN6I 5.17.13-z423-generic #1 SMP PREEMPT Tue Aug 20 11:49:36 CST 2024 x86_64
+Kernel command line: BOOT_IMAGE=/boot/vmlinuz-5.17.13-z423-generic root=UUID=78cd8bee-169e-47d0-856b-ad732d673bfe ro net.ifnames=0 biosdevname=0
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.1 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.0.log", Time: Fri Nov 29 04:34:18 2024
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+Obt-Message: Xinerama extension is not present on the server
+Openbox-Message: Unable to find a valid menu file "/var/lib/openbox/debian-menu.xml"
+/usr/bin/xrandr: cannot find preferred mode
+feh WARNING: You have no HOME, cannot read configuration
+/bin/sh: 1: exec: /usr/lib/update-notifier/ubuntu-advantage-notification: not found
+/bin/sh: 1: exec: update-notifier: not found
+/bin/sh: 1: exec: /usr/bin/spice-vdagent: not found
+/bin/sh: 1: exec: nm-applet: not found
+/bin/sh: 1: exec: xdg-user-dirs-gtk-update: not found
+/bin/sh: 1: exec: /usr/libexec/gnome-shell-overrides-migration.sh: not found
+/bin/sh: 1: exec: system-config-printer-applet: not found
+/bin/sh: 1: exec: /usr/libexec/evolution-data-server/evolution-alarm-notify: not found
+/bin/sh: 1: exec: /usr/libexec/geoclue-2.0/demos/agent: not found
+Failed to launch bus: Failed to connect to session busFailure: Module initialization failed
+XIO:  fatal IO error 4 (Interrupted system call) on X server ":0"
+/usr/bin/xinit:       after 853 requests (853 known processed) with 0 events remaining.
+connection to X server lost
+
+waiting for X server to shut down (II) Server terminated successfully (0). Closing log file.
+
+/usr/bin/xinit: unexpected signal 15
+/zspace/update/unzip/Z04A_SERVICE/zspace/applications/services/xunlei
+start cp openbox config
+end cp openbox config
+start restart xinit
+end restart xinit
+
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux Z423-BN6I 5.17.13-z423-generic #2 SMP PREEMPT Thu Nov 21 12:49:35 CST 2024 x86_64
+Kernel command line: BOOT_IMAGE=/boot/vmlinuz-5.17.13-z423-generic root=UUID=78cd8bee-169e-47d0-856b-ad732d673bfe ro net.ifnames=0 biosdevname=0
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.1 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.0.log", Time: Tue Dec 31 03:24:57 2024
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+Obt-Message: Xinerama extension is not present on the server
+Openbox-Message: Unable to find a valid menu file "/var/lib/openbox/debian-menu.xml"
+/usr/bin/xrandr: cannot find preferred mode
+feh WARNING: You have no HOME, cannot read configuration
+/bin/sh: 1: exec: /usr/lib/update-notifier/ubuntu-advantage-notification: not found
+/bin/sh: 1: exec: update-notifier: not found
+/bin/sh: 1: exec: nm-applet: not found
+/bin/sh: 1: exec: /usr/bin/spice-vdagent: not found
+/bin/sh: 1: exec: xdg-user-dirs-gtk-update: not found
+/bin/sh: 1: exec: /usr/libexec/gnome-shell-overrides-migration.sh: not found
+/bin/sh: 1: exec: system-config-printer-applet: not found
+/bin/sh: 1: exec: /usr/libexec/evolution-data-server/evolution-alarm-notify: not found
+/bin/sh: 1: exec: /usr/libexec/geoclue-2.0/demos/agent: not found
+Failed to launch bus: Failed to connect to session busFailure: Module initialization failed
+/zspace/update/unzip/Z04A_SERVICE/zspace/applications/services/xunlei
+start cp openbox config
+end cp openbox config
+start restart xinit
+end restart xinit
+
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux Z423-BN6I 5.17.13-z423-generic #2 SMP PREEMPT Thu Nov 21 12:49:35 CST 2024 x86_64
+Kernel command line: BOOT_IMAGE=/boot/vmlinuz-5.17.13-z423-generic root=UUID=78cd8bee-169e-47d0-856b-ad732d673bfe ro net.ifnames=0 biosdevname=0 iommu=soft
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.1 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.0.log", Time: Fri Jan 17 04:29:53 2025
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+Obt-Message: Xinerama extension is not present on the server
+Openbox-Message: Unable to find a valid menu file "/var/lib/openbox/debian-menu.xml"
+/usr/bin/xrandr: cannot find preferred mode
+feh WARNING: You have no HOME, cannot read configuration
+/bin/sh: 1: exec: /usr/lib/update-notifier/ubuntu-advantage-notification: not found
+/bin/sh: 1: exec: update-notifier: not found
+/bin/sh: 1: exec: /usr/bin/spice-vdagent: not found
+/bin/sh: 1: exec: nm-applet: not found
+/bin/sh: 1: exec: xdg-user-dirs-gtk-update: not found
+/bin/sh: 1: exec: /usr/libexec/gnome-shell-overrides-migration.sh: not found
+/bin/sh: 1: exec: system-config-printer-applet: not found
+/bin/sh: 1: exec: /usr/libexec/evolution-data-server/evolution-alarm-notify: not found
+/bin/sh: 1: exec: /usr/libexec/geoclue-2.0/demos/agent: not found
+Failed to launch bus: Failed to connect to session busFailure: Module initialization failed
+/usr/bin/xinit: connection to X server lost
+
+waiting for X server to shut down XIO:  fatal IO error 4 (Interrupted system call) on X server ":0"
+      after 1111 requests (1111 known processed) with 0 events remaining.
+(II) Server terminated successfully (0). Closing log file.
+
+/usr/bin/xinit: unexpected signal 15
+/zspace/update/unzip/Z04A_SERVICE/zspace/applications/services/xunlei
+start cp openbox config
+end cp openbox config
+start restart xinit
+end restart xinit
+
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux Z423-BN6I 5.17.13-z423-generic #4 SMP PREEMPT Wed Feb 19 17:24:43 CST 2025 x86_64
+Kernel command line: BOOT_IMAGE=/boot/vmlinuz-5.17.13-z423-generic root=UUID=78cd8bee-169e-47d0-856b-ad732d673bfe ro net.ifnames=0 biosdevname=0 iommu=soft
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.1 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.0.log", Time: Fri Jun 27 03:44:24 2025
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+Obt-Message: Xinerama extension is not present on the server
+Openbox-Message: Unable to find a valid menu file "/var/lib/openbox/debian-menu.xml"
+/usr/bin/xrandr: cannot find preferred mode
+feh WARNING: You have no HOME, cannot read configuration
+/bin/sh: 1: exec: /usr/lib/update-notifier/ubuntu-advantage-notification: not found
+/bin/sh: 1: exec: update-notifier: not found
+/bin/sh: 1: exec: /usr/bin/spice-vdagent: not found
+/bin/sh: 1: exec: nm-applet: not found
+/bin/sh: 1: exec: xdg-user-dirs-gtk-update: not found
+/bin/sh: 1: exec: /usr/libexec/gnome-shell-overrides-migration.sh: not found
+/bin/sh: 1: exec: system-config-printer-applet: not found
+/bin/sh: 1: exec: /usr/libexec/evolution-data-server/evolution-alarm-notify: not found
+/bin/sh: 1: exec: /usr/libexec/geoclue-2.0/demos/agent: not found
+Failed to launch bus: Failed to connect to session busFailure: Module initialization failed
+/usr/bin/xinit: connection to X server lost
+
+waiting for X server to shut down XIO:  fatal IO error 4 (Interrupted system call) on X server ":0"
+      after 853 requests (853 known processed) with 0 events remaining.
+(II) Server terminated successfully (0). Closing log file.
+
+/usr/bin/xinit: unexpected signal 15
